@@ -2,7 +2,7 @@
 site_name = "Frysk Leare Lieder"
 site_url = "https://richelbilderbeek.github.io/FryskLeareLieder/"
 repo_url = "https://github.com/richelbilderbeek/FryskLeareLieder"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 # Count visitors per page with GoatCounter, see docs/javascripts/goatcounter.js
 extra_javascript = [
